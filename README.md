@@ -24,9 +24,13 @@ This project focuses on predicting credit card default risk using a hybrid Spark
 ## Results
 
 * ROC Curve Analysis
+![alt text](roc_curves_all.png)
 * Confusion Matrix
+![alt text](confusion_matrices_all-1.png)
 * SHAP Explainability
+![alt text](shap_summary.png)
 * Performance Evaluation
+![alt text](cost_plot-2.png)
 
 ## Project Structure
 
